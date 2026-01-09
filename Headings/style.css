@@ -1,0 +1,53 @@
+@font-face {
+  font-family: MyFont;
+  src: url(./Another\ Danger\ -\ Demo.otf);
+}
+*{
+  margin : 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+}
+
+h1{
+  color: red;
+  background-color:palegreen;
+  font-size: 100px;
+  font-family: MyFont;  
+  font-weight: 900;
+  font-style: italic;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+#H{
+  color: blue;
+  background-color: yellow;
+  text-transform : uppercase;
+} 
+
+#love{
+  color: white;
+  background-color: black;
+  text-transform: lowercase;
+}
+
+.ln{
+  color: purple;
+  background-color: pink;
+  font-size: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  font-style: normal;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+div{
+  color: palevioletred;
+  height: 100px;
+}
